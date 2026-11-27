@@ -19,6 +19,8 @@ def ordre_colonnes(mot_cle):
 def chiffrer(message, mot_cle):
     mot_cle = mot_cle.upper()
     nb_col = len(mot_cle)
+    if nb_col == 0:
+        raise ValueError("le mot-cle ne doit pas etre vide")
 
     # completer avec des X
     while len(message) % nb_col != 0:
@@ -39,6 +41,8 @@ def chiffrer(message, mot_cle):
 def dechiffrer(message, mot_cle):
     mot_cle = mot_cle.upper()
     nb_col = len(mot_cle)
+    if nb_col == 0:
+        raise ValueError("le mot-cle ne doit pas etre vide")
     nb_lignes = len(message) // nb_col
     if len(message) % nb_col != 0:
         raise ValueError("la longueur du message doit etre un multiple de la longueur du mot-cle")
