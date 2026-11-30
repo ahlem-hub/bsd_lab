@@ -2,7 +2,7 @@
 
 M2 Bioinformatique — Bio et Sécurisation des Données.
 
-Rendus de groupe (Ahlem,Mohammed).
+Rendus de groupe (Ahlem,Mohamed).
 
 CryptoBox est notre outil de chiffrement, codé en Python sans bibliothèque de
 cryptographie. Il est complété à chaque séance.
