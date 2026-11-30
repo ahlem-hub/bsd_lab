@@ -1,7 +1,7 @@
 # CryptoBox - menu principal
 # lancer avec : python3 main.py
 
-from cryptobox import cesar, substitution, transposition
+from cryptobox import cesar, substitution, transposition, vigenere, casseur_vigenere
 
 
 def nettoyer(texte):
@@ -71,6 +71,36 @@ def menu_transposition():
         print("Erreur :", e)
 
 
+def menu_vigenere():
+    print("1. Chiffrer")
+    print("2. Dechiffrer")
+    print("3. Casser (longueur connue)")
+    print("4. Casser (longueur inconnue, L = 2 a 10)")
+    choix = input("> ")
+    if choix in ("1", "2"):
+        msg = input("Message : ")
+        cle = input("Cle : ").strip().upper()
+        if choix == "1":
+            print("Resultat :", vigenere.chiffrer(msg.upper(), cle))
+        else:
+            print("Resultat :", vigenere.dechiffrer(msg.upper(), cle))
+    elif choix == "3":
+        msg = input("Message chiffre : ")
+        L = int(input("Longueur de la cle : "))
+        cle = casseur_vigenere.casser(msg, L)
+        print("Cle trouvee :", cle)
+        print("Debut du texte dechiffre :")
+        print(vigenere.dechiffrer(msg, cle)[:300])
+    elif choix == "4":
+        msg = input("Message chiffre : ")
+        L, cle, clair = casseur_vigenere.casser_longueur_inconnue(msg)
+        print("Longueur :", L, "- Cle :", cle)
+        print("Debut du texte dechiffre :")
+        print(clair[:300])
+    else:
+        print("choix invalide")
+
+
 def main():
     while True:
         print()
@@ -78,6 +108,7 @@ def main():
         print("1. Cesar")
         print("2. Substitution")
         print("3. Transposition par colonnes")
+        print("4. Vigenere")
         print("0. Quitter")
         choix = input("> ")
         if choix == "1":
@@ -86,6 +117,8 @@ def main():
             menu_substitution()
         elif choix == "3":
             menu_transposition()
+        elif choix == "4":
+            menu_vigenere()
         elif choix == "0":
             break
         else:
