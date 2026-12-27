@@ -35,6 +35,11 @@ def extraire_code(phrase):
     return None
 
 
+# la trace doit etre le fichier original (300 x 300), pas une capture d'ecran :
+# le score ne corrige pas l'echelle, une trace reduite donne INCONNU meme pour le vrai coupable
+if empreintes.charger_gris(TRACE).shape != (300, 300):
+    raise SystemExit("trace.png n'est pas l'image originale 300 x 300 : la retelecharger")
+
 # ---------- 1) comparaison des scores ----------
 resultats = empreintes.comparer(TRACE, SUSPECTS)
 

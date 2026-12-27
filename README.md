@@ -266,7 +266,7 @@ reponse   : BSD{VLFK}
 |---|---|
 | `cryptobox/empreintes.py` | Score trace / empreinte (OpenCV), lecture du dossier des suspects, annotation, extraction du code |
 | `challenges/tp4_challenge.py` | Enquête complète : scores, seuil, déchiffrement Vigenère, réponse |
-| `challenges/data/trace.png` | La trace relevée sur la clé USB |
+| `challenges/data/trace.png` | La trace relevée sur la clé USB (image originale, 300 × 300) |
 | `challenges/data/empreintes/` | Les 49 empreintes comparées (`teamXX_CLE.png` ou `CLE.png`) |
 | `tests/test_tp4.py` | Tests unitaires (score, Vigenère) |
 
@@ -287,62 +287,62 @@ Seuil : **0,60** (**49 empreintes** testées).
 
 | Clé | Score | Angle | Verdict |
 |---|---|---|---|
-| COTON | 0,4020 | -15° | non |
-| OLIVIER | 0,3900 | -24° | non |
-| FUSAIN | 0,3861 | 9° | non |
-| PECHER | 0,3609 | 6° | non |
-| CANNELLE | 0,3552 | -12° | non |
-| ORANGER | 0,3425 | -18° | non |
-| MENTHE | 0,3363 | 6° | non |
-| NOISETTE | 0,3293 | -12° | non |
-| MUSCADE | 0,3285 | -9° | non |
-| LAVANDE | 0,3202 | 3° | non |
-| MYRTILLE | 0,3126 | -18° | non |
-| VANILLE | 0,2985 | -9° | non |
-| EBENE | 0,2932 | -57° | non |
-| AMANDE | 0,2917 | -15° | non |
-| PLATANE | 0,2916 | -9° | non |
-| TAMARIN | 0,2894 | -12° | non |
-| CHENE | 0,2846 | -24° | non |
-| CORIANDRE | 0,2798 | 6° | non |
-| SEQUOIA | 0,2796 | -12° | non |
-| NOYER | 0,2795 | 15° | non |
-| POIVRIER | 0,2778 | -18° | non |
-| CITRON | 0,2773 | -27° | non |
-| JASMIN | 0,2749 | 15° | non |
-| PIMENT | 0,2729 | -27° | non |
-| FIGUIER | 0,2728 | 6° | non |
-| CERISIER | 0,2723 | -9° | non |
-| ERABLE | 0,2710 | -30° | non |
-| HETRE | 0,2704 | -3° | non |
-| SAPIN | 0,2700 | -12° | non |
-| ANIS | 0,2661 | 12° | non |
-| ORCHIDEE | 0,2627 | 15° | non |
-| BASILIC | 0,2540 | -9° | non |
-| SAFRAN | 0,2531 | 0° | non |
-| CUMIN | 0,2477 | 30° | non |
-| ACACIA | 0,2441 | -12° | non |
-| TULIPE | 0,2411 | -6° | non |
-| BAMBOU | 0,2306 | 24° | non |
-| TILLEUL | 0,2269 | -6° | non |
-| ROMARIN | 0,2262 | 30° | non |
-| PEUPLIER | 0,2252 | 48° | non |
-| PIVOINE | 0,2229 | 51° | non |
-| GINGEMBRE | 0,2227 | 6° | non |
-| FRAMBOISE | 0,2207 | 6° | non |
-| MIMOSA | 0,2199 | -21° | non |
-| CYPRES | 0,2097 | 24° | non |
-| MELEZE | 0,2073 | 12° | non |
-| LILAS | 0,2065 | 6° | non |
-| GLYCINE | 0,2038 | -9° | non |
-| BOULEAU | 0,1950 | 0° | non |
+| CUMIN | 0,4067 | -60° | non |
+| MIMOSA | 0,3883 | -36° | non |
+| GINGEMBRE | 0,3865 | 3° | non |
+| BOULEAU | 0,3717 | 3° | non |
+| CYPRES | 0,3529 | -27° | non |
+| TULIPE | 0,3511 | -3° | non |
+| CITRON | 0,3502 | -3° | non |
+| BAMBOU | 0,3494 | -3° | non |
+| MELEZE | 0,3482 | -15° | non |
+| JASMIN | 0,3464 | -27° | non |
+| TILLEUL | 0,3458 | -33° | non |
+| PIMENT | 0,3447 | -36° | non |
+| PEUPLIER | 0,3438 | -3° | non |
+| CORIANDRE | 0,3389 | -9° | non |
+| GLYCINE | 0,3362 | -33° | non |
+| HETRE | 0,3294 | -33° | non |
+| ORANGER | 0,3286 | -33° | non |
+| LILAS | 0,3253 | 9° | non |
+| PIVOINE | 0,3235 | 12° | non |
+| FIGUIER | 0,3204 | -39° | non |
+| NOYER | 0,3201 | -39° | non |
+| ROMARIN | 0,3164 | -9° | non |
+| AMANDE | 0,3118 | -27° | non |
+| VANILLE | 0,3117 | -51° | non |
+| BASILIC | 0,3065 | 15° | non |
+| ORCHIDEE | 0,3025 | 15° | non |
+| ERABLE | 0,2990 | -27° | non |
+| CHENE | 0,2918 | -42° | non |
+| SEQUOIA | 0,2896 | -24° | non |
+| SAFRAN | 0,2868 | -33° | non |
+| POIVRIER | 0,2855 | -39° | non |
+| ANIS | 0,2853 | -3° | non |
+| OLIVIER | 0,2775 | 45° | non |
+| ACACIA | 0,2766 | 6° | non |
+| CERISIER | 0,2735 | 0° | non |
+| MUSCADE | 0,2733 | 6° | non |
+| CANNELLE | 0,2731 | 24° | non |
+| FRAMBOISE | 0,2714 | -18° | non |
+| COTON | 0,2620 | -18° | non |
+| PLATANE | 0,2615 | 12° | non |
+| TAMARIN | 0,2585 | -9° | non |
+| MYRTILLE | 0,2550 | -21° | non |
+| NOISETTE | 0,2499 | -12° | non |
+| SAPIN | 0,2355 | -15° | non |
+| PECHER | 0,2348 | -18° | non |
+| LAVANDE | 0,2309 | 21° | non |
+| MENTHE | 0,2250 | -6° | non |
+| EBENE | 0,2199 | -45° | non |
+| FUSAIN | 0,2145 | 18° | non |
 
 ### Les pièges
 
 - **Le faux jumeau** : une empreinte très ressemblante, mais avec un score plus bas. Dans `tp4_challenge.py`, lorsqu'un suspect dépasse le seuil de `0,60`, le script affiche aussi l'écart avec le 2e meilleur score pour écarter ce cas.
 - **Le faux doigt** : la trace n’appartient à personne de la promo.
 
-**Piège rencontré ici : le faux doigt.** Sur les **49 empreintes** présentes dans `challenges/data/empreintes/`, le meilleur score est **`0,4020`** (`COTON`, suivi de `OLIVIER` à `0,3900`, soit un écart de `0,0120`), nettement en dessous du seuil de **`0,60`**. De plus, aucune des 49 clés ne déchiffre le message Vigenère en français lisible.
+**Piège rencontré ici : le faux doigt.** Sur les **49 empreintes** présentes dans `challenges/data/empreintes/`, le meilleur score est **`0,4067`** (`CUMIN`, suivi de `MIMOSA` à `0,3883`, soit un écart de `0,0184`), nettement en dessous du seuil de **`0,60`**. De plus, aucune des 49 clés ne déchiffre le message Vigenère en français lisible.
 
 - **Verdict avec ce dossier** : aucun suspect ne dépasse `0,60` → piège du **faux doigt**, la réponse est **`INCONNU`**.
 
@@ -356,57 +356,57 @@ Si un coupable est trouvé (score > `0,60`), `tp4_challenge.py` génère `challe
 $ python3 -m challenges.tp4_challenge
 tableau des scores (seuil = 0.60) :
   team       cle          score  angle
-  -          COTON       0.4020    -15
-  -          OLIVIER     0.3900    -24
-  -          FUSAIN      0.3861      9
-  -          PECHER      0.3609      6
-  -          CANNELLE    0.3552    -12
-  -          ORANGER     0.3425    -18
-  -          MENTHE      0.3363      6
-  -          NOISETTE    0.3293    -12
-  -          MUSCADE     0.3285     -9
-  -          LAVANDE     0.3202      3
-  -          MYRTILLE    0.3126    -18
-  -          VANILLE     0.2985     -9
-  -          EBENE       0.2932    -57
-  -          AMANDE      0.2917    -15
-  -          PLATANE     0.2916     -9
-  -          TAMARIN     0.2894    -12
-  -          CHENE       0.2846    -24
-  -          CORIANDRE   0.2798      6
-  -          SEQUOIA     0.2796    -12
-  -          NOYER       0.2795     15
-  -          POIVRIER    0.2778    -18
-  -          CITRON      0.2773    -27
-  -          JASMIN      0.2749     15
-  -          PIMENT      0.2729    -27
-  -          FIGUIER     0.2728      6
-  -          CERISIER    0.2723     -9
-  -          ERABLE      0.2710    -30
-  -          HETRE       0.2704     -3
-  -          SAPIN       0.2700    -12
-  -          ANIS        0.2661     12
-  -          ORCHIDEE    0.2627     15
-  -          BASILIC     0.2540     -9
-  -          SAFRAN      0.2531      0
-  -          CUMIN       0.2477     30
-  -          ACACIA      0.2441    -12
-  -          TULIPE      0.2411     -6
-  -          BAMBOU      0.2306     24
-  -          TILLEUL     0.2269     -6
-  -          ROMARIN     0.2262     30
-  -          PEUPLIER    0.2252     48
-  -          PIVOINE     0.2229     51
-  -          GINGEMBRE   0.2227      6
-  -          FRAMBOISE   0.2207      6
-  -          MIMOSA      0.2199    -21
-  -          CYPRES      0.2097     24
-  -          MELEZE      0.2073     12
-  -          LILAS       0.2065      6
-  -          GLYCINE     0.2038     -9
-  -          BOULEAU     0.1950      0
+  -          CUMIN       0.4067    -60
+  -          MIMOSA      0.3883    -36
+  -          GINGEMBRE   0.3865      3
+  -          BOULEAU     0.3717      3
+  -          CYPRES      0.3529    -27
+  -          TULIPE      0.3511     -3
+  -          CITRON      0.3502     -3
+  -          BAMBOU      0.3494     -3
+  -          MELEZE      0.3482    -15
+  -          JASMIN      0.3464    -27
+  -          TILLEUL     0.3458    -33
+  -          PIMENT      0.3447    -36
+  -          PEUPLIER    0.3438     -3
+  -          CORIANDRE   0.3389     -9
+  -          GLYCINE     0.3362    -33
+  -          HETRE       0.3294    -33
+  -          ORANGER     0.3286    -33
+  -          LILAS       0.3253      9
+  -          PIVOINE     0.3235     12
+  -          FIGUIER     0.3204    -39
+  -          NOYER       0.3201    -39
+  -          ROMARIN     0.3164     -9
+  -          AMANDE      0.3118    -27
+  -          VANILLE     0.3117    -51
+  -          BASILIC     0.3065     15
+  -          ORCHIDEE    0.3025     15
+  -          ERABLE      0.2990    -27
+  -          CHENE       0.2918    -42
+  -          SEQUOIA     0.2896    -24
+  -          SAFRAN      0.2868    -33
+  -          POIVRIER    0.2855    -39
+  -          ANIS        0.2853     -3
+  -          OLIVIER     0.2775     45
+  -          ACACIA      0.2766      6
+  -          CERISIER    0.2735      0
+  -          MUSCADE     0.2733      6
+  -          CANNELLE    0.2731     24
+  -          FRAMBOISE   0.2714    -18
+  -          COTON       0.2620    -18
+  -          PLATANE     0.2615     12
+  -          TAMARIN     0.2585     -9
+  -          MYRTILLE    0.2550    -21
+  -          NOISETTE    0.2499    -12
+  -          SAPIN       0.2355    -15
+  -          PECHER      0.2348    -18
+  -          LAVANDE     0.2309     21
+  -          MENTHE      0.2250     -6
+  -          EBENE       0.2199    -45
+  -          FUSAIN      0.2145     18
 
-aucun score > 0.6 (meilleur = 0.4020) : personne n'a ce doigt
+aucun score > 0.6 (meilleur = 0.4067) : personne n'a ce doigt
 (si des empreintes manquent, ajoute celles des autres teams / du fichier de police)
 reponse : INCONNU
 ```
